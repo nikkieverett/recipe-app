@@ -1,5 +1,5 @@
 ---
-title: chicken cobbler
+title: chicken cobbler (pot pie)
 ingredients: |-
   * 1﻿ stick of butter
   * 2﻿ C milk
